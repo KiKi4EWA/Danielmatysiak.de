@@ -652,3 +652,28 @@ const HEART_SVG = '<svg viewBox="0 0 24 22" aria-hidden="true"><path d="M12 21C6
     tiles.forEach(t => io.observe(t));
   }
 })();
+
+// Catalog playlist: load Spotify only after the visitor clicks.
+(() => {
+  const button = document.querySelector('.catalog-player-toggle');
+  const box = document.getElementById('catalog-player-frame');
+  if (!button || !box) return;
+  button.addEventListener('click', () => {
+    const show = box.hidden;
+    if (show) {
+      const frame = document.createElement('iframe');
+      frame.src = 'https://open.spotify.com/embed/playlist/44Zwktl5kZuWgpxrYorRQI?utm_source=generator&theme=0';
+      frame.title = '4Spur Records Der Katalog';
+      frame.height = '152';
+      frame.allow = 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';
+      frame.allowFullscreen = true;
+      box.appendChild(frame);
+    } else {
+      box.replaceChildren();
+    }
+    box.hidden = !show;
+    button.setAttribute('aria-expanded', String(show));
+    button.querySelector('.catalog-player-load').hidden = show;
+    button.querySelector('.catalog-player-close').hidden = !show;
+  });
+})();
