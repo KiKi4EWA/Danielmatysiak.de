@@ -2335,3 +2335,16 @@ button.panel-cover.is-portrait { border: 0; cursor: zoom-in; }
 .artist-link { padding: 0; border: 0; background: none; font: inherit; letter-spacing: inherit; text-transform: inherit; color: inherit; cursor: pointer; text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); text-underline-offset: 0.2em; transition: color 160ms var(--ease-out), text-decoration-color 160ms var(--ease-out); }
 @media (hover: hover) and (pointer: fine) { .artist-link:hover { color: var(--accent); text-decoration-color: currentColor; } }
 .artist-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Compact catalog playlist with explicit consent before Spotify is loaded. */
+.catalog-player { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter) 2rem; }
+.catalog-player-inner { max-width: 640px; }
+.catalog-player-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin-bottom: .65rem; }
+.catalog-player-heading p { margin: 0; }
+.catalog-player-heading, .catalog-player-toggle { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+.catalog-player-heading a { color: inherit; text-underline-offset: 3px; }
+.catalog-player-toggle { background: none; border: 1px solid var(--line); padding: .55rem .85rem; cursor: pointer; }
+.catalog-player-toggle:hover, .catalog-player-heading a:hover { color: var(--accent); }
+.catalog-player-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.catalog-player-note { font-size: 12px; line-height: 1.5; color: var(--muted); margin: .6rem 0; max-width: 60ch; }
+#catalog-player-frame iframe { display: block; width: 100%; height: 152px; border: 0; border-radius: 12px; margin-top: .75rem; }
