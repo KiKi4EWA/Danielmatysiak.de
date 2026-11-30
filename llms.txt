@@ -33,9 +33,9 @@ Neun Klangformate:
 8. Team-Audio-Session — gemeinsames Audio-Format für Gruppen, Kollegien oder Teams
 9. Klang für Raum und Ausstellung — Audio für Ausstellung, Installation oder Ort
 
-## Label: 4Spur Records
+## Label: 4Spur Records (Vierspur Records)
 
-4Spur Records ist ein unabhängiges Label für Dub, Reggae, Hip-Hop, Electronic, Ambient und House Music. Standort: Berlin / Worldwide. Vertrieb: The Orchard. Der Katalog umfasst 50+ Releases seit 2006 (Singles, EPs, Alben), chronologisch sortiert, mit Spotify-Player und Links zu Spotify und Apple Music.
+4Spur Records, auch Vierspur Records geschrieben, ist ein unabhängiges Label für Dub, Reggae, Hip-Hop, Electronic, Ambient und House Music. Standort: Berlin / Worldwide. Vertrieb: The Orchard. Der Katalog umfasst 50+ Releases seit 2006 (Singles, EPs, Alben), chronologisch sortiert, mit Spotify-Player und Links zu Spotify und Apple Music.
 
 Künstler im Katalog: Bass Juicey 808, Bullit Berlin, Daniel Matysiak, Debbie Parker inc., Dr. OmniChord, Eli#, Ete & Ali, Kaia Avéh, KiKi4EWA, KingAli 030, Mad Mountain Berlin, The Afterhour, TrapHole.
 
@@ -51,10 +51,17 @@ Artists auf 4Spur Records:
 - KingAli 030: Projekt mit Wurzeln in den späten Neunzigern, nicht an Medium oder Genre gebunden, Sitz Berlin.
 - The Afterhour: lose Truppe für improvisierte Krautrock-Sessions im Berlin der 2000er Jahre, jahrelang live auf Festivals und in Clubs.
 
+## Jurji Piano Teacher
+
+Von Daniel Matysiak entwickelter Klaviertrainer für Browser und Mac. MIDI-Keyboard, Tonarten, Akkorde, Harmonielehre, Stücke und Klangmodule. Website: https://jurji.de/
+Vorstellung: https://danielmatysiak.de/lab.html#jurji
+
 ## Produktionen für andere Künstler
 
 Daniel Matysiak produziert, mischt und mastert Releases anderer Künstler, außerhalb von 4Spur Records. Auswahl mit Cover, Credits und Player: https://danielmatysiak.de/produktionen.html
 
+- Justus, Audio88, Jack Orsen: Genie Kings (2026), enthalten auf dem Album Armes Deutschland (Normale Musik, 13.11.2026). Daniel Matysiaks Credit gilt für diesen Song: Vocal Recording, Vocal Tracking. Spotify: https://open.spotify.com/track/2vPyACbZg4sBhWHzK19TYV
+- Fumanschu, Justus: DadFlex (2025). Rolle: Vocal Recording, Vocal Tracking. Spotify: https://open.spotify.com/track/5PXDH6Itd4XC3etrbL8acd
 - Tiita, Katerband: La Desconfianza (Live) (Single, 2025) — Rolle: Production, Mix — Spotify: https://open.spotify.com/album/0C9um67V8T5aKq8Pcnr7lp
 - Nicolas Sosa: CASI (Single, 2024) — Rolle: Production, Mix, Master — Spotify: https://open.spotify.com/album/1fOf8B4Vbh8c3gm1FGVdDk
 - ANNA T, Nicolas Sosa: Saturn Returns (EP, 2024) — Rolle: Mix, Master — Hören ohne Anmeldung: https://promo.theorchard.com/TPjCbQFuHXs3TTveIwRx
